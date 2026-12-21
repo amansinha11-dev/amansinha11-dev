@@ -42,7 +42,7 @@ I'm **Aman Sinha** — a final-year **B.Tech (IT)** student at **KIIT University
 - 🧠 Focused on **MERN + TypeScript**, **Computer Vision**, and **System Design**
 - 🏆 **SIH 2025** — Smart India Hackathon Participant
 - ⚡ Strong **DSA & OOP** foundation across **C++, Java, and Python**
-- 🌐 Portfolio → **[amansinhaportfoilo.netlify.app](https://amansinhaportfoilo.netlify.app)**
+- 🌐 Portfolio → **[https://amansinha11-devportfolio.netlify.app/](https://amansinha11-devportfolio.netlify.app/)**
 - 📬 Contact → **[sinhaaman479@gmail.com](mailto:sinhaaman479@gmail.com)**
 
 </td>
